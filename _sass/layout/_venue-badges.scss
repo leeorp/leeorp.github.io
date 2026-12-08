@@ -22,6 +22,8 @@
   /* Venue-specific color coding */
   
   /* ISCA venues - Blue */
+  &[data-venue="isca-2028"],
+  &[data-venue="isca-2027"],
   &[data-venue="isca-2026"],
   &[data-venue="isca-2015"] {
     border-color: #0066cc;
@@ -35,6 +37,8 @@
   }
   
   /* MICRO/Micro venues - Purple */
+  &[data-venue="micro-2028"],
+  &[data-venue="micro-2027"],
   &[data-venue="micro-2026"],
   &[data-venue="micro-2026-tbd"] {
     border-color: #7c3aed;
@@ -48,6 +52,8 @@
   }
   
   /* HPCA venues - Teal */
+  &[data-venue="hpca-2028"],
+  &[data-venue="hpca-2027"],
   &[data-venue="hpca-2026"],
   &[data-venue="hpca-2025"] {
     border-color: #0891b2;
