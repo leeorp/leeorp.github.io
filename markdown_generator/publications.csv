@@ -1,5 +1,5 @@
 pub_date,title,venue,excerpt,citation,url_slug,paper_url,slides_url,category
-2026-11-01, TheTerminator: Determining Urgent Instructions at Rename, HPCA 2027, Lightweight instruction steering at rename based on readiness and urgency, , TheTerminator, , , papers
+2027-03-20, TheTerminator: Determining Urgent Instructions at Rename, HPCA 2027, Lightweight instruction steering at rename based on readiness and urgency, , TheTerminator, , , papers
 2026-11-01, Exploiting Program Semantics for Hardware Prefetching, Micro 2026, Slice based semantic prefethcing with extrapolation and value based approximate trigger, , Semantic_prefetch, ../files/Exploiting Program Semantics for Hardware Prefetching.pdf, , papers
 2026-11-01, Enabling Adaptive Policy Arbitration with Context Awareness, Micro 2026, Context based set dueling for cache replacement and prefetch throttling, , CASD, TBD, , papers
 2026-06-01, Bumper: Hinting Instruction Usefulness for Robust Unified Caches, ISCA 2026, Retirement based hints for code caching in the L2, , Bumper, https://ease-lab.github.io/ease_website/pubs/BUMPER_ISCA26.pdf, , papers
